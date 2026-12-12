@@ -9,7 +9,7 @@ weight_kg = col2.number_input("Weight (kg)", min_value=20, max_value=200, value=
 if st.button("Calculate my BMI"):
     bmi = weight_kg / (height_cm / 100) ** 2
     st.write(f"{name}, your BMI is {bmi:.1f}")
-        if bmi < 18.5:
+    if bmi < 18.5:
         category, tip = "Underweight", "Add healthy calories: nuts, milk, eggs."
         st.warning(f"{name}, your BMI is {bmi:.1f}: {category}")
     elif bmi < 25:
